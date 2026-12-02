@@ -15,6 +15,7 @@
 - [autonomous-coding の要約](claude-quickstarts-autonomous-coding.md) - Anthropic の claude-quickstarts リポジトリにある autonomous-coding の要約で、初期化エージェントとコーディングエージェントの 2 段構成で、何セッションもかけてアプリを作らせる最小のハーネスの仕組みと、Bash コマンドを許可リストで絞る安全対策を説明する。
 - [常時稼働エージェントの作り方: 5 つの基本部品](claude-resources-building-always-on-agents.md) - Anthropic の記事「常時稼働エージェントの構築 (Building always-on agents)」の要約で、複数セッションにまたがって無人で動き続けるエージェントを支える 5 つのインフラ部品を説明する。
 - [AI ネイティブ SDLC プレイブック: 6 つのステージと成果物駆動の開発サイクル](claude-resources-the-ai-native-sdlc-playbook.md) - Anthropic の記事「The AI-Native SDLC Playbook」の要約で、コード実装が最速になった時代に開発ライフサイクルの 6 段階をバージョン管理された Markdown 成果物でつなぐ実践手法をまとめる。
+- [AI エージェントのためのゼロトラスト](claude-resources-zero-trust-for-ai-agents.md) - Anthropic の記事とガイド「Zero Trust for AI agents」の要約で、自律的に動く AI エージェントに特有の脅威と、3 段階の統制・8 フェーズの実装手順・エージェント型のセキュリティ運用を説明する。
 - [エージェントを用いた E2E テストを良くする 5 つのヒント](e2e-5-tips-for-writing-good-agentic-tests.md) - e2e ブログの記事「5 Tips for Writing Good Agentic Tests with e2e」の要約で、AI エージェントによる E2E テストを壊れにくくデバッグしやすく保つ 5 つの設計原則を説明する。
 - [モデルと働く人間のための「もっと野心的になる」方法](felixrieseberg-how-to-be-more-ambitious.md) - Felix Rieseberg の記事「How to be more ambitious: A tutorial for humans with models」の要約で、AI モデルへの頼み方を Altitude・Depth・Range の 3 方向に広げる方法を説明する。
 - [LearnHarness: 状態機械と DAG で能動的学習を強制する AI チューターハーネス](github-amosblomqvist-learnharness.md) - Eero Alvar Amos Blomqvist の GitHub リポジトリ「amosblomqvist/learnharness」の要約で、自由対話ではなく決定論的な状態機械と DAG カリキュラムで難解な主題を教えるローカルファーストのハーネス設計をまとめる。
