@@ -127,6 +127,7 @@ OpenCode にはすでにこの機能があるので、OpenCode 向けにこう�
 
 ## See also
 
+- [Ralph の始め方](/references/ai/aihero-getting-started-with-ralph.md)
 - [Getting Started With Ralph](https://www.aihero.dev/getting-started-with-ralph/)
 - [11 Tips For AI Coding With Ralph](https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum)
 - [autonomous-coding の要約](/references/ai/claude-quickstarts-autonomous-coding.md)

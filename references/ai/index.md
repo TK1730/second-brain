@@ -2,6 +2,7 @@
 
 - [0xarcos による Claude Code の自動検証フックと Failure Ratchet](0xarcos-claude-code-failure-ratchet.md) - Ariel Arcos (@0xarcos) の X 投稿および公開知見の要約で、Claude Code のフック機能と失敗台帳 (Failure Ratchet) を用いてエージェントの失敗を再発防止ルールへ変える仕組みを説明する。
 - [AI エージェントに好かれるコードベースの作り方](aihero-codebases-ai-agents-love.md) - Matt Pocock の記事「How To Make Codebases AI Agents Love」の要約。Deep Module でコードベースを AI が辿りやすく検証しやすい形にする考え方。
+- [Ralph の始め方](aihero-getting-started-with-ralph.md) - AI Hero の記事「Getting Started With Ralph」の日本語訳で、同じプロンプトをループで繰り返し実行し、AI に PRD からタスクを選ばせて 1 機能ずつコミットさせる Ralph を、Claude Code と Docker Sandbox で組む手順を説明する。
 - [AFK Ralph で Claude Code の出力をストリーミングする方法](aihero-stream-claude-code-with-afk-ralph.md) - AI Hero の記事「Here's How To Stream Claude Code With AFK Ralph」の日本語訳で、--print で無人実行すると画面が空になる問題を、stream-json と jq で途中経過を表示しつつ完了判定の結果も受け取るスクリプトで解決する。
 - [Attio のエージェント時代に向けた CRM アーキテクチャ](attio-architecture-agentic-revenue.md) - Attio のアーキテクチャ解説ページ「The architecture for agentic revenue」の要約で、人間と AI エージェントの双方に最適化されたハイブリッド CRM データ基盤の 5 つの柱を説明する。
 - [エージェントの失敗をどの層で直すか: ハーネス・ループ・グラフの切り分け](beamnxw-agent-harness-loop-graph-engineering.md) - beamnxw (@beamnxw) のエージェント設計論の要約で、AI エージェントの失敗原因をハーネス層・ループ層・グラフ層の 3 層に切り分けて修正する設計フレームワークを説明する。
