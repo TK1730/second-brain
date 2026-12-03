@@ -4,6 +4,7 @@
 - [AI エージェントに好かれるコードベースの作り方](aihero-codebases-ai-agents-love.md) - Matt Pocock の記事「How To Make Codebases AI Agents Love」の要約。Deep Module でコードベースを AI が辿りやすく検証しやすい形にする考え方。
 - [Attio のエージェント時代に向けた CRM アーキテクチャ](attio-architecture-agentic-revenue.md) - Attio のアーキテクチャ解説ページ「The architecture for agentic revenue」の要約で、人間と AI エージェントの双方に最適化されたハイブリッド CRM データ基盤の 5 つの柱を説明する。
 - [エージェントの失敗をどの層で直すか: ハーネス・ループ・グラフの切り分け](beamnxw-agent-harness-loop-graph-engineering.md) - beamnxw (@beamnxw) のエージェント設計論の要約で、AI エージェントの失敗原因をハーネス層・ループ層・グラフ層の 3 層に切り分けて修正する設計フレームワークを説明する。
+- [チームが実際に使うソフトウェアファクトリーの作り方](bholmesdev-how-to-build-a-software-factory.md) - Ben Holmes（@BHolmesDev）の X 記事「How to build a software factory you'll actually use」の要約で、ブループリント化・トリアージとスペック・検証・マージリスク評価の 4 段階で、信頼できるエージェントの開発ラインを作る方法を説明する。
 - [効果的なエージェント自動化の作り方](claude-blog-building-effective-agent-automations.md) - Claude ブログの記事「Building effective agent automations」の要約で、定期実行で情報源を読み、前回からの変化をまとめて投稿するエージェントを Claude Managed Agents で作るときの失敗パターンと対策をまとめる。
 - [Claude Code チームのコードレビューの進め方](claude-blog-claude-code-team-code-review.md) - claude.dev ブログの記事「How the Claude Code team does code review」の要約で、エージェントがコードの大半を書く状況において、人の時間を節約しつつ差し戻しを増やさないレビューの仕組みを説明する。
 - [どの Claude モデルで開発すべきか: Fable・Opus・Sonnet・Haiku の使い分け](claude-blog-which-claude-model-should-you-build-with.md) - claude.dev ブログの記事「Which Claude model should you build with? Fable, Opus, Sonnet, or Haiku」の要約で、4 つの Claude モデルの性能・料金・完了タスクあたりのコストと組み合わせ方を整理する。
