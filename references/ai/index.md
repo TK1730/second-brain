@@ -4,6 +4,8 @@
 - [AI エージェントに好かれるコードベースの作り方](aihero-codebases-ai-agents-love.md) - Matt Pocock の記事「How To Make Codebases AI Agents Love」の要約。Deep Module でコードベースを AI が辿りやすく検証しやすい形にする考え方。
 - [Ralph の始め方](aihero-getting-started-with-ralph.md) - AI Hero の記事「Getting Started With Ralph」の日本語訳で、同じプロンプトをループで繰り返し実行し、AI に PRD からタスクを選ばせて 1 機能ずつコミットさせる Ralph を、Claude Code と Docker Sandbox で組む手順を説明する。
 - [AFK Ralph で Claude Code の出力をストリーミングする方法](aihero-stream-claude-code-with-afk-ralph.md) - AI Hero の記事「Here's How To Stream Claude Code With AFK Ralph」の日本語訳で、--print で無人実行すると画面が空になる問題を、stream-json と jq で途中経過を表示しつつ完了判定の結果も受け取るスクリプトで解決する。
+- [Ralph で AI コーディングをするための 11 のヒント](aihero-tips-for-ai-coding-with-ralph.md) - AI Hero の記事「11 Tips For AI Coding With Ralph Wiggum」の日本語訳で、AI コーディング CLI をループで自律的に動かす Ralph について、範囲の決め方・進捗の記録・フィードバックループ・タスクの大きさと優先順位・品質の伝え方・サンドボックス・費用・応用の 11 項目を説明する。
+- [Anthropic の Ralph プラグインがだめな理由（bash のループを使え）](aihero-why-the-anthropic-ralph-plugin-sucks.md) - AI Hero の記事「Why the Anthropic Ralph plugin sucks (use a bash loop instead)」の日本語訳で、1 つのセッションの中でループする公式プラグインはコンテキストを埋めて LLM を「dumb zone」に追いやるため、反復ごとに新しいコンテキストで始まる bash のループを使うべきだと説明する。
 - [Attio のエージェント時代に向けた CRM アーキテクチャ](attio-architecture-agentic-revenue.md) - Attio のアーキテクチャ解説ページ「The architecture for agentic revenue」の要約で、人間と AI エージェントの双方に最適化されたハイブリッド CRM データ基盤の 5 つの柱を説明する。
 - [エージェントの失敗をどの層で直すか: ハーネス・ループ・グラフの切り分け](beamnxw-agent-harness-loop-graph-engineering.md) - beamnxw (@beamnxw) のエージェント設計論の要約で、AI エージェントの失敗原因をハーネス層・ループ層・グラフ層の 3 層に切り分けて修正する設計フレームワークを説明する。
 - [チームが実際に使うソフトウェアファクトリーの作り方](bholmesdev-how-to-build-a-software-factory.md) - Ben Holmes（@BHolmesDev）の X 記事「How to build a software factory you'll actually use」の要約で、ブループリント化・トリアージとスペック・検証・マージリスク評価の 4 段階で、信頼できるエージェントの開発ラインを作る方法を説明する。

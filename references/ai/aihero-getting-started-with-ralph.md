@@ -194,6 +194,8 @@ Ralph はただのループである。単純だからこそ、いくらでも�
 
 ## See also
 
+- [Ralph で AI コーディングをするための 11 のヒント](/references/ai/aihero-tips-for-ai-coding-with-ralph.md)
+- [Anthropic の Ralph プラグインがだめな理由（bash のループを使え）](/references/ai/aihero-why-the-anthropic-ralph-plugin-sucks.md)
 - [Ralph（Geoffrey Huntley）](https://ghuntley.com/ralph/)
 - [11 Tips For AI Coding With Ralph](https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum)
 - [AFK Ralph で Claude Code の出力をストリーミングする方法](/references/ai/aihero-stream-claude-code-with-afk-ralph.md)

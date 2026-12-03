@@ -10,9 +10,9 @@ stale_after: 2027-12-03T00:00:00Z
 
 # AFK Ralph で Claude Code の出力をストリーミングする方法
 
-AI Hero の記事「Here's How To Stream Claude Code With AFK Ralph」の日本語訳。Ralph を Claude Code で無人実行（AFK: away from keyboard）すると画面が空のまま何も見えない、という問題を解決するスクリプトを紹介する。
+AI Hero の記事 [Here's How To Stream Claude Code With AFK Ralph](https://www.aihero.dev/heres-how-to-stream-claude-code-with-afk-ralph) の日本語訳。Ralph を Claude Code で無人実行（AFK: away from keyboard）すると画面が空のまま何も見えない、という問題を解決するスクリプトを紹介する。
 
-- 出典: AI Hero（aihero.dev）の記事。ユーザーが貼り付けた本文から訳した。記事の URL と著者名は本文に無く、確認できていない。
+- 出典: ユーザーが貼り付けた本文から訳した。URL は同じサイトの別記事のリンクから補った。著者名は本文に無く、確認できていない。
 - 本文書は記事の見出し順に沿った訳である。スクリプトは原文のまま載せる。
 
 Ralph を知らない場合は、先に次の記事を読むとよい。
@@ -127,6 +127,8 @@ OpenCode にはすでにこの機能があるので、OpenCode 向けにこう�
 
 ## See also
 
+- [Ralph で AI コーディングをするための 11 のヒント](/references/ai/aihero-tips-for-ai-coding-with-ralph.md)
+- [Anthropic の Ralph プラグインがだめな理由（bash のループを使え）](/references/ai/aihero-why-the-anthropic-ralph-plugin-sucks.md)
 - [Ralph の始め方](/references/ai/aihero-getting-started-with-ralph.md)
 - [Getting Started With Ralph](https://www.aihero.dev/getting-started-with-ralph/)
 - [11 Tips For AI Coding With Ralph](https://www.aihero.dev/tips-for-ai-coding-with-ralph-wiggum)
